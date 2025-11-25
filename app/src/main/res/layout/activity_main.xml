@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#00FF00"
+            android:textSize="16sp"
+            android:layout_marginStart="10dp" />
+
+    </LinearLayout>
+
+    <!-- Hiển thị điểm số -->
+    <TextView
+        android:id="@+id/numberDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="95 100 100"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ĐUA THÚ"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Đường đua -->
+    <RelativeLayout
+        android:id="@+id/raceTrack"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:background="#1a1a1a"
+        android:padding="10dp">
+
+        <!-- Vạch xuất phát -->
+        <View
+            android:layout_width="3dp"
+            android:layout_height="match_parent"
+            android:background="#FFFFFF"
+            android:layout_alignParentStart="true" />
+
+        <!-- Vạch đích -->
+        <View
+            android:layout_width="3dp"
+            android:layout_height="match_parent"
+            android:background="#FF0000"
+            android:layout_alignParentEnd="true" />
+
+        <!-- Đường kẻ ngang cho các làn đua -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#333333"
+            android:layout_centerVertical="true" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#333333"
+            android:layout_marginTop="100dp" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#333333"
+            android:layout_marginTop="-100dp" />
+
+    </RelativeLayout>
+
+    <!-- Nút bắt đầu đua -->
+    <Button
+        android:id="@+id/grossingButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="BẮT ĐẦU ĐUA"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="#00FF00"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Hiển thị kết quả -->
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nhấn BẮT ĐẦU ĐUA để bắt đầu!"
+        android:textColor="#00FF00"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nguyen Anh Duc, 2722211159"
+        android:textColor="#666666"
+        android:textSize="12sp"
+        android:gravity="right" />
+
+</LinearLayout>

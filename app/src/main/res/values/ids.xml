@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="raceTrack" type="id" />
+    <item name="numberDisplay" type="id" />
+    <item name="resultText" type="id" />
+    <item name="grossingButton" type="id" />
+</resources>
